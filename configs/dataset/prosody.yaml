@@ -1,0 +1,13 @@
+dataset_name: "prosody"
+dataset_loc: "extracted_prosody_embeddings" # Path to prosody embeddings
+
+# Data paths for training (will be created automatically)
+train_embeddings_path: "./data/processed/prosody_train_embeddings.pt"
+train_label1_path: "./data/processed/prosody_train_label1.pt"
+train_label2_path: "./data/processed/prosody_train_label2.pt"
+
+# Prosody-specific parameters
+emotion_labels: ["confused", "default", "happy"]
+speaker_labels: ["ex01", "ex02", "ex04"]
+public_label: "emotion"  # emotion as utility (public)
+private_label: "speaker"  # speaker as privacy (private) 

@@ -1,0 +1,13 @@
+dataset_name: "content_multi_privacy"
+dataset_loc: "extracted_content_embeddings" # Path to content embeddings
+
+# Data paths for training (will be created automatically)
+train_embeddings_path: "./data/processed/content_train_embeddings.pt"
+train_label1_path: "./data/processed/content_train_label1.pt"
+train_label2_path: "./data/processed/content_train_label2.pt"
+
+# Content-specific parameters (multi-privacy setup)
+emotion_labels: ["confused", "default", "happy"]
+speaker_labels: ["ex01", "ex02", "ex04"]
+public_label: "none"  # No public label in multi-privacy setup
+private_labels: ["emotion", "speaker"]  # Both emotion and speaker as private labels 

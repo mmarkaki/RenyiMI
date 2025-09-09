@@ -1,0 +1,6 @@
+dataset_name: "content"
+dataset_loc: "extracted_content_embeddings"
+emotion_labels: ["confused", "default", "happy"]
+speaker_labels: ["ex01", "ex02", "ex04"]
+public_label: "speaker"  # Speaker identity to preserve
+private_label: "emotion"  # Emotion to protect 

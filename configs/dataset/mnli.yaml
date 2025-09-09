@@ -1,0 +1,9 @@
+dataset_name: "mnli"
+combination_type: "concat" # choices = ["concat", "join", "premise_only"]
+dataset_loc: "./data/processed"
+st_model_name: "all-MiniLM-L12-v2"
+
+# Data paths for training
+train_embeddings_path: "./data/processed/mnli_train_embeddings.npy"
+train_label1_path: "./data/processed/mnli_train_label1.npy"
+train_label2_path: "./data/processed/mnli_train_label2.npy"

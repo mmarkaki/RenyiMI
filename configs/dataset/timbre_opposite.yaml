@@ -1,0 +1,13 @@
+dataset_name: "timbre_opposite"
+dataset_loc: "extracted_embeddings" # Path to timbre embeddings
+
+# Data paths for training (will be created automatically)
+train_embeddings_path: "./data/processed/timbre_opposite_train_embeddings.pt"
+train_label1_path: "./data/processed/timbre_opposite_train_label1.pt"
+train_label2_path: "./data/processed/timbre_opposite_train_label2.pt"
+
+# Timbre opposite-specific parameters
+emotion_labels: ["confused", "default", "happy"]
+speaker_labels: ["ex01", "ex02", "ex04"]
+public_label: "emotion"  # emotion as utility (public)
+private_label: "speaker"  # speaker as privacy (private) 

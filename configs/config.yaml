@@ -1,0 +1,15 @@
+defaults:
+  - _self_
+  - dataset: mnli  # Change to 'expresso' to use Expresso dataset
+  - encoder: main
+  - simulation: utility_privacy
+
+seed: 42
+device_idx: 3
+
+# Dataset selection - change this to switch between datasets
+dataset_name: "mnli"  # Options: "mnli", "expresso"
+
+hydra:
+  run:
+    dir: ./exps/training/${now:%Y-%m-%d}_${now:%H-%M-%S}
